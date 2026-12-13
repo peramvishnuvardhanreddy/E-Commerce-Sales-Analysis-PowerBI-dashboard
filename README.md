@@ -15,7 +15,8 @@ The dashboard helps analyze sales performance, customers, products, profitabilit
 - DAX
 - Excel
 - SQL
-
+- Extract, transform, load(ETL)
+- data visulization
 ## 📌 Dashboard Pages
 
 ### 🏠 Home
